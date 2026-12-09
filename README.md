@@ -4,7 +4,7 @@ Free offline prompt-screening assistant for Chrome/Chromium. No account, subscri
 
 **Limitations:** This is a best-effort public preview, not anonymization, DLP or a clinical tool. Some sensitive details may remain. Do not use for real patient records, confidential or regulated information. No automatic send, website scanning, site integration or file coverage. The review checkbox gates the Copy button, not manual clipboard use. Local reply restoration must remain private. Do not rely on this preview as a security boundary.
 
-Installation: [download the release ZIP](https://github.com/nsolland/reht-privacy-shield/releases/download/v0.9.0/reht-privacy-shield-0.9.0.zip), extract it, open chrome://extensions, enable Developer mode, select Load unpacked and choose the extracted folder containing manifest.json. Pin the extension and open the side panel. No Chrome Web Store listing yet.
+Installation: [download the release ZIP](https://github.com/rrglab/reht-privacy-shield/releases/download/v0.9.0/reht-privacy-shield-0.9.0.zip), extract it, open chrome://extensions, enable Developer mode, select Load unpacked and choose the extracted folder containing manifest.json. Pin the extension and open the side panel. No Chrome Web Store listing yet.
 
 The packaged extension has been tested on Chromium with its bundled model and zero observed HTTP(S) requests. See NOTICE for third-party attribution. The separate REHT-trained Norwegian clinical research models are not bundled or distributed in this preview.
 
