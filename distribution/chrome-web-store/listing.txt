@@ -1,0 +1,16 @@
+Name: REHT Privacy Shield
+Language: English
+Price: Free
+Visibility: Public
+Category: Privacy & Security (or closest available privacy/productivity category)
+Single purpose: Help users manually review and mask potentially identifying text before they copy it elsewhere, entirely within the extension panel.
+Description:
+REHT Privacy Shield is a free offline prompt-screening preview for Chrome. Paste ordinary, non-confidential or synthetic text, run the included local model and rule engine, review the masked result, and explicitly acknowledge review before copying. Optional extra words and reversible pseudonyms are held in the panel session; detected credentials are not restored. No account, subscription, telemetry, website access or remote inference. This preview does not guarantee anonymization, data-loss prevention or detection of all sensitive details; do not enter confidential, regulated or real clinical records. Copying places text in the system clipboard. Clear the panel or close it to discard temporary mappings.
+Privacy policy URL: https://github.com/rrglab/reht-privacy-shield/blob/main/PRIVACY.txt
+Support: https://github.com/rrglab/reht-privacy-shield/issues
+Homepage: https://github.com/rrglab/reht-privacy-shield
+Permission justification: sidePanel provides the isolated local composer interface; no host permissions or storage permission. Local WASM and model packaged with extension; no remote executable code.
+Data handling: User-entered text is processed locally, not collected or transmitted by the extension; no persistent extension storage, no sale, no advertising, no third-party transfer by the extension. User-initiated clipboard copying is outside our control once performed. Disclose local processing of text and possible identifiers in the privacy section consistent with the actual dashboard definitions. Do not claim zero handling of personal data or guaranteed anonymization.
+Package: https://github.com/rrglab/reht-privacy-shield/releases/download/v0.9.0/reht-privacy-shield-0.9.0.zip
+Developer dashboard: https://chrome.google.com/webstore/devconsole
+Submission requires the authorized publisher to register and upload the initial item in the dashboard, complete listing/privacy/distribution fields, and submit for Google review. No submission or approval claimed here.
