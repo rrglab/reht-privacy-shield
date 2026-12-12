@@ -1,0 +1,24 @@
+name: Public verification
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: ${{ github.event.repository.visibility == 'public' && github.repository_owner == 'rrglab' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Verify public release checksum
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --output reht-privacy-shield-0.9.0.zip https://github.com/rrglab/reht-privacy-shield/releases/download/v0.9.0/reht-privacy-shield-0.9.0.zip
+          sha256sum --check "$GITHUB_WORKSPACE/SHA256SUMS.txt"
+          unzip -tq reht-privacy-shield-0.9.0.zip
